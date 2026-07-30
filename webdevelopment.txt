@@ -1,0 +1,11 @@
+Questions
+What does HTML stand for?
+What is the purpose of CSS in a web page?
+What is JavaScript used for?
+Name three common HTML tags.
+Which HTML tag is used to create a hyperlink?
+Which CSS property changes the text color?
+Which HTML tag is used to display an image?
+What is the difference between an ordered list and an unordered list?
+What does the acronym URL stand for?
+Write a simple HTML page that displays the heading "Welcome to My Website" and a paragraph saying "This is my first web page."
